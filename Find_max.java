@@ -16,6 +16,7 @@ public class Find_max {
         // System.out.print(" "+max);
 
         int max = Math.max(c, Math.max(a,b));
+        System.out.println(max);
 
 
 
