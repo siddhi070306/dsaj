@@ -15,6 +15,9 @@ public class Switch {
             case "grapes":
                 System.out.println("summer fruit");
                 break;
+                default:{
+                    System.out.print("enter correct spelling");
+                }
         }
     }
 }
