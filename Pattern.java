@@ -9,7 +9,8 @@ public class Pattern {
         // p2(n);
         // p3(n);
         // p4(n);
-        p5(n);
+        // p5(n);
+        p6(n);
     }
 
     // use seperate function and then write the code
@@ -78,25 +79,33 @@ public class Pattern {
             }
             System.out.println();
     }   
-    output-->
+    // output-->    *  
+    //             ***
+    //            *****
+        
 
 }
-      public static void p5(int n){
+      public static void p6(int n){
         for(int i=0;i<n;i++){
             //space
-            for(int j=0;j<n-i-1;j++){
+            for(int j=0;j<i;j++){
                  System.out.print(" ");
             }
             //star
-            for(int j=0;j<2*i+1;j++){
+            for(int j=0;j<2*n-(2*i+1);j++){
                 System.out.print("*");                    
             }
             //space 
-            for(int j=0;j<n-i-1;j++){
+            for(int j=0;j<i;j++){
                 System.out.print(" ");
             }
             System.out.println();
     }   
 
 }
+// output-->
+//             *******
+//              *****
+//               ***
+//                *
 }
