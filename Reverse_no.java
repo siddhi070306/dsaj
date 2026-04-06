@@ -11,6 +11,5 @@ public class Reverse_no {
           
              }
              System.out.println(ans);
-             System.out.println(ans);
             }
 }
