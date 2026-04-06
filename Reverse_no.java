@@ -10,6 +10,7 @@ public class Reverse_no {
             ans=ans*10+rem;
           
              }
-        System.out.println(ans);
-    }
+             System.out.println(ans);
+             System.out.println(ans);
+            }
 }
