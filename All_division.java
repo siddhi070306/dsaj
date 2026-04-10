@@ -9,7 +9,7 @@ public class All_division {
                 System.out.print(" "+i);
                 if((n/i)!=i){
                    System.out.print(" "+n/i);
-                   System.out.print(" "+n/i);
+                   
                 }
              }
         }
