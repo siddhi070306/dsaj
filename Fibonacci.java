@@ -12,7 +12,7 @@ public class Fibonacci {
         a=temp;
         count++;
        }
-            System.out.println("the number is "+b);
+            System.out.println(b);
         }
     }
 
