@@ -2,18 +2,17 @@ public class Fibonacci_with_recursion {
 
     // Recursive method to find the nth Fibonacci number
     public static int fibonacci(int n) {
-        if (n <= 1) {
+        if (n<=1) {
             return n;
         }
-        return fibonacci(n - 1) + fibonacci(n - 2);
+        return fibonacci(n-1)+fibonacci(n-2);
     }
-
     public static void main(String[] args) {
-        int n = 10; // Number of terms to print
-        System.out.println("The " + n + "th Fibonacci number is: " + fibonacci(n));
+        int n=10; // Number of terms to print
+        System.out.println("The "+n+"th Fibonacci number is: " + fibonacci(n));
         
-        System.out.print("Fibonacci Series up to " + n + ": ");
-        for (int i = 0; i < n; i++) {
+        System.out.print("Fibonacci Series up to " +n+ ": ");
+        for (int i=0;i<n;i++) {
             System.out.print(fibonacci(i) + " ");
         }
         System.out.println();
